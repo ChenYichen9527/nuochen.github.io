@@ -1,7 +1,8 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
+<html lang="en">
 <head>
 	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title data-zh="陈诺的个人主页">Nuo Chen</title>
 	<style>
 		body{
 			color: #333;
@@ -156,50 +157,74 @@
 		.aaai-2027 .sub-left img{
 			object-fit: contain;
 		}
+		.language-switch{
+			margin-bottom: 18px;
+		}
+		.language-switch button{
+			font: inherit;
+			color: #333;
+			background: #fff;
+			border: 1px solid #999;
+			border-radius: 3px;
+			padding: 4px 10px;
+			cursor: pointer;
+		}
+		.language-switch button[aria-pressed="true"]{
+			color: #fff;
+			background: #333;
+			border-color: #333;
+		}
 	</style>
 </head>
 <body>
 	<div id="container">
+		<div id="language-switch" class="language-switch" role="group" aria-label="Language / 语言" hidden>
+			<button type="button" data-switch-language="en" lang="en" aria-pressed="true">English</button>
+			<button type="button" data-switch-language="zh-CN" lang="zh-CN" aria-pressed="false">中文</button>
+		</div>
 		<div id="left">			
 			<img width="200" height="200" src="imgs/cn.jpg">
 		</div>
 		<div id="right">
-			<div id="name">Nuo Chen (陈诺) </div>
+			<div id="name" data-zh="陈诺（Nuo Chen）">Nuo Chen (陈诺)</div>
 			<div id="info">
-				<p>Postdoctoral Researcher</p>
-				<p>Peking University</p>
-				<p>Email: chennuo@peking.edu.cn /  chennuo97@nudt.edu.cn</p>
+				<p data-zh="博士后研究员">Postdoctoral Researcher</p>
+				<p data-zh="北京大学">Peking University</p>
+				<p><span data-zh="邮箱：">Email: </span>chennuo@peking.edu.cn /  chennuo97@nudt.edu.cn</p>
 			</div>
 			         <a href="https://www.researchgate.net/profile/Nuo-Chen-58/research" target="_blank" rel="nofollow"><span>Research Gate</span></a>  |
 			         <a href="https://github.com/ChenYichen9527" target="_blank" rel="nofollow"><span>Github</span></a>  |
-				 <a href="https://scholar.google.com.hk/citations?user=sqQrXwQAAAAJ&hl=zh-CN" target="_blank" rel="nofollow"><span>Google Scholar</span></a>  
+				 <a href="https://scholar.google.com.hk/citations?user=sqQrXwQAAAAJ&hl=zh-CN" target="_blank" rel="nofollow"><span data-zh="谷歌学术">Google Scholar</span></a>  
 			
 			</div>
 
 		<div class="clear"></div>
 		<div class="section">
-			<span class="Title"><b>Brief Bio</b></span><p>			
-				<div class="Bio">
+			<span class="Title"><b data-zh="个人简介">Brief Bio</b></span><p>			
+				<div class="Bio" data-language="en">
 					I received my M.S. degree in Mechanical and Electrical Engineering from Central South University (CSU) in 2022 and my B.E. degree in Mechanical Design, Manufacture and Automation from CSU in 2019. 
 					I received  my Ph.D. degree in Information and Communication Engineering from the National University of Defense Technology (NUDT) in 2026.  I am currently a postdoctoral researcher at Peking University, working with Prof. Yonghong Tian.
 					My research interests focus on event-based vision and computational imaging, particularly 
 					on <b style="mso-bidi-font-weight:normal">neuromorphic camera image processing</b> and <b style="mso-bidi-font-weight:normal">event-based object detection</b>.
 				</div>
+				<div class="Bio" data-language="zh-CN" hidden>
+					我于2019年获得中南大学机械设计制造及其自动化专业学士学位，2022年获得中南大学机电工程专业硕士学位，2026年获得国防科技大学信息与通信工程专业博士学位。目前在北京大学从事博士后研究，合作导师为田永鸿教授。我的研究方向为事件视觉与计算成像，主要关注<b>神经形态相机图像处理</b>和<b>基于事件的目标检测</b>。
+				</div>
 
 
 	<div class="section">
-		<span class="Title"><b>News</b></span><p>
+		<span class="Title"><b data-zh="最新动态">News</b></span><p>
 		<hr style="BORDER-LEFT-STYLE: none; BORDER-TOP: gray 2px groove; HEIGHT: 0px; BORDER-BOTTOM-STYLE: none; BORDER-RIGHT-STYLE: none">
 		<div class="paper long"><b>
 			<div class="sub-right">
 			<div class="paperName"><b>	
-2026 | Three papers were accepted to <span style="color:red">AAAI 2027</span>.<br>
-2026.06 | Our paper "Instance Segmentation as Tracking: A New Paradigm for Multi-Small-Object Tracking with Event Cameras" is accepted by <span style="color:red">ECCV 2026 (oral)</span>. <br>
-2026.05 | Our paper "Motion and Appearance Decoupling Representation for Event Cameras" is selected as an <span style="color:red">ESI Hot Paper</span>.<br>
-2026.02 | Our paper "Towards Persistence: Learning Topological Constraints for Event-based Small Object Detection" is accepted by <span style="color:red">CVPR 2026</span>. <br>		
-2025.09 | Our paper "Motion and Appearance Decoupling Representation for Event Cameras" is accepted by <span style="color:red">IEEE TIP</span>.<br>
-2025.07 | Our paper "Event-based Tiny Object Detection: A Benchmark Dataset and Baseline" is accepted by <span style="color:red">ICCV 2025</span>. <br>
-2025.05 | Our paper "Event-based Motion Deblurring with Blur-aware Reconstruction Filter" is accepted by <span style="color:red">IEEE TCSVT</span>.
+2026 | <span data-zh="三篇论文被">Three papers were accepted to</span> <span style="color:red" lang="en">AAAI 2027</span><span data-zh="接收。">.</span><br>
+2026.06 | <span data-zh="论文">Our paper</span> "<span lang="en">Instance Segmentation as Tracking: A New Paradigm for Multi-Small-Object Tracking with Event Cameras</span>" <span data-zh="被">is accepted by</span> <span style="color:red" lang="en">ECCV 2026 (oral)</span><span data-zh="接收。">.</span><br>
+2026.05 | <span data-zh="论文">Our paper</span> "<span lang="en">Motion and Appearance Decoupling Representation for Event Cameras</span>" <span data-zh="入选">is selected as an</span> <span style="color:red" lang="en">ESI Hot Paper</span><span data-zh="。">.</span><br>
+2026.02 | <span data-zh="论文">Our paper</span> "<span lang="en">Towards Persistence: Learning Topological Constraints for Event-based Small Object Detection</span>" <span data-zh="被">is accepted by</span> <span style="color:red" lang="en">CVPR 2026</span><span data-zh="接收。">.</span><br>
+2025.09 | <span data-zh="论文">Our paper</span> "<span lang="en">Motion and Appearance Decoupling Representation for Event Cameras</span>" <span data-zh="被">is accepted by</span> <span style="color:red" lang="en">IEEE TIP</span><span data-zh="接收。">.</span><br>
+2025.07 | <span data-zh="论文">Our paper</span> "<span lang="en">Event-based Tiny Object Detection: A Benchmark Dataset and Baseline</span>" <span data-zh="被">is accepted by</span> <span style="color:red" lang="en">ICCV 2025</span><span data-zh="接收。">.</span><br>
+2025.05 | <span data-zh="论文">Our paper</span> "<span lang="en">Event-based Motion Deblurring with Blur-aware Reconstruction Filter</span>" <span data-zh="被">is accepted by</span> <span style="color:red" lang="en">IEEE TCSVT</span><span data-zh="接收。">.</span>
 			</b></div>
 			</b></div>
 		</b></div>
@@ -211,10 +236,10 @@
 
 		<div class="clear"></div>
 	<div class="section aaai-2027">
-		<span class="Title"><b>Publications --- 2027</b></span>
+		<span class="Title"><b data-zh="论文发表 — 2027">Publications --- 2027</b></span>
 		<hr style="BORDER-LEFT-STYLE: none; BORDER-TOP: gray 2px groove; HEIGHT: 0px; BORDER-BOTTOM-STYLE: none; BORDER-RIGHT-STYLE: none">
 
-		<div class="paper short">
+		<div class="paper short" lang="en">
 			<div class="sub-left">
 				<a href="imgs/aaai2027-s2-poem.jpg"><img width="200" height="130" src="imgs/aaai2027-s2-poem.jpg" alt="S-squared POEM's comparison of event polarity correlations in targets and backgrounds"></a>
 			</div>
@@ -225,7 +250,7 @@
 			</div>
 		</div>
 
-		<div class="paper short">
+		<div class="paper short" lang="en">
 			<div class="sub-left">
 				<a href="imgs/aaai2027-sgnet.jpg"><img width="200" height="130" src="imgs/aaai2027-sgnet.jpg" alt="SGNet's peripheral scanning and foveal gazing stages"></a>
 			</div>
@@ -236,7 +261,7 @@
 			</div>
 		</div>
 
-		<div class="paper short">
+		<div class="paper short" lang="en">
 			<div class="sub-left">
 				<a href="imgs/aaai2027-jinsight.jpg"><img width="200" height="130" src="imgs/aaai2027-jinsight.jpg" alt="JinSight's omni-domain learning and infrared small target tasks"></a>
 			</div>
@@ -249,14 +274,14 @@
 	</div>
 
 	<div class="section">
-	<span class="Title"><b>Publications --- 2026</b></span><p><p>
+	<span class="Title"><b data-zh="论文发表 — 2026">Publications --- 2026</b></span><p><p>
 	<hr style="BORDER-LEFT-STYLE: none; BORDER-TOP: gray 2px groove; HEIGHT: 0px; BORDER-BOTTOM-STYLE: none; BORDER-RIGHT-STYLE: none">
 
 
 
 
 
-		<div class="paper short">
+		<div class="paper short" lang="en">
 				<div class="sub-left">
 					<span></span>
 					<img border="0" width="200" height="130" src="imgs/eccv2026.png">
@@ -284,7 +309,7 @@
 
 
 							
-		<div class="paper short">
+		<div class="paper short" lang="en">
 				<div class="sub-left">
 					<span></span>
 					<img border="0" width="200" height="130" src="imgs/CVPR2026.png">
@@ -308,10 +333,10 @@
 		
 	<div class="clear"></div>
 	<div class="section">
-	<span class="Title"><b>Publications --- 2025</b></span><p><p>
+	<span class="Title"><b data-zh="论文发表 — 2025">Publications --- 2025</b></span><p><p>
 	<hr style="BORDER-LEFT-STYLE: none; BORDER-TOP: gray 2px groove; HEIGHT: 0px; BORDER-BOTTOM-STYLE: none; BORDER-RIGHT-STYLE: none">
 		
-		<div class="paper short">
+		<div class="paper short" lang="en">
 				<div class="sub-left">
 					<span></span>
 					<img border="0" width="200" height="130" src="imgs/ICCV.jpg">
@@ -333,7 +358,7 @@
 				</div>
 			</div>
 
-				<div class="paper short">
+				<div class="paper short" lang="en">
 				<div class="sub-left">
 					<span></span>
 					<img border="0" width="200" height="130" src="imgs/TIP.jpg">
@@ -355,7 +380,7 @@
 				</div>
 			</div>
 
-						<div class="paper short">
+						<div class="paper short" lang="en">
 				<div class="sub-left">
 					<span></span>
 					<img border="0" width="200" height="130" src="imgs/tcsvt.jpg">
@@ -395,21 +420,21 @@
 			
 
 			<div class="section">
-				<span class="Title"><b>Research Grants</b></span>
+				<span class="Title"><b data-zh="科研项目">Research Grants</b></span>
 				<hr style="BORDER-LEFT-STYLE: none; BORDER-TOP: gray 2px groove; HEIGHT: 0px; BORDER-BOTTOM-STYLE: none; BORDER-RIGHT-STYLE: none">
 				<div class="paperName">
-					<b>China Postdoctoral Science Foundation General Grant</b><br>
-					Principal Investigator (PI)
+					<b data-zh="中国博士后科学基金面上资助项目">China Postdoctoral Science Foundation General Grant</b><br>
+					<span data-zh="项目主持人">Principal Investigator (PI)</span>
 				</div>
 			</div>
 
 			<div class="section">
-				<span class="Title"><b>Awards & Honors</b></span><p>
+				<span class="Title"><b data-zh="奖励与荣誉">Awards &amp; Honors</b></span><p>
 				<hr style="BORDER-LEFT-STYLE: none; BORDER-TOP: gray 2px groove; HEIGHT: 0px; BORDER-BOTTOM-STYLE: none; BORDER-RIGHT-STYLE: none">
 		
 				<div class="paperName"><b>
-					2026 | Outstanding Graduate of Hunan Province<br>	
-					2025 | National Scholarship (Ministry of Education, Top 2%)<br>		
+					2026 | <span data-zh="湖南省优秀毕业生">Outstanding Graduate of Hunan Province</span><br>
+					2025 | <span data-zh="国家奖学金（教育部，前 2%）">National Scholarship (Ministry of Education, Top 2%)</span><br>
 					
 
 				</b></div>
@@ -423,11 +448,38 @@
 		
 			<!-- Last update time begjin -->
 			<div style="border-top: 3px solid #555; text-align: center;">
-				<p style="color: #555;">Last updated: 2026-12-04</p>
+				<p style="color: #555;"><span data-zh="最后更新：">Last updated: </span>2026-12-04</p>
 			</div>
 			<!-- Last update time end -->
 
 	</div>
-	
+	<script>
+		const languageSwitch = document.getElementById('language-switch');
+		const languageButtons = languageSwitch.querySelectorAll('button');
+		const languageBlocks = document.querySelectorAll('[data-language]');
+		const labels = Array.from(document.querySelectorAll('[data-zh]'), element => ({
+			element,
+			en: element.textContent,
+			'zh-CN': element.dataset.zh
+		}));
+
+		function setLanguage(language) {
+			document.documentElement.lang = language;
+			for (const label of labels) {
+				label.element.textContent = label[language];
+			}
+			for (const block of languageBlocks) {
+				block.hidden = block.dataset.language !== language;
+			}
+			for (const button of languageButtons) {
+				button.setAttribute('aria-pressed', String(button.dataset.switchLanguage === language));
+			}
+		}
+
+		for (const button of languageButtons) {
+			button.addEventListener('click', () => setLanguage(button.dataset.switchLanguage));
+		}
+		languageSwitch.hidden = false;
+	</script>
 </body>
 </html>
